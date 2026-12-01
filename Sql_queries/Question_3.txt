@@ -1,0 +1,6 @@
+SELECT u.id, u.name,
+    COUNT(o.id) AS total_orders
+FROM users u
+LEFT JOIN orders o
+ON u.id = o.user_id
+GROUP BY u.id, u.name;

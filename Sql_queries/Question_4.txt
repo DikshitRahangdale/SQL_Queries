@@ -1,0 +1,4 @@
+SELECT order_id,COUNT(id) AS total_items
+FROM order_items
+GROUP BY order_id
+HAVING COUNT(id) > 1;
